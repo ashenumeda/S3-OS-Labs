@@ -1,3 +1,30 @@
+# Pintos build directories
+/build/
+/obj/
+/bin/
+/tmp/
+
+# Toolchain and large downloaded files
+/toolchain/
+/qemu/
+/gcc-6.2.0.tar.bz2
+/*.tar.bz2
+/*.tar.gz
+
+# Backup, temp, and swap files
+*~
+*.swp
+*.swo
+*.bak
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
 # Build directories
 build/
 obj/
