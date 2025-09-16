@@ -1,0 +1,33 @@
+# Build directories
+build/
+obj/
+bin/
+
+# Toolchain archives (very large)
+toolchain/src/*.tar.bz2
+toolchain/build/
+toolchain/install/
+
+# OS-generated files
+*.o
+*.d
+*.elf
+*.out
+*.i
+*.s
+*.img
+*.dsk
+
+# Backup and temp files
+*~
+*.swp
+*.swo
+*.log
+
+# IDE / Editor settings
+.vscode/
+.idea/
+*.code-workspace
+
+# Pintos simulator logs
+pintosqemu.log
